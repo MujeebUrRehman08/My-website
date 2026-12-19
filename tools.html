@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Website | Tools</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">MySite</a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="tools.html">Tools</a>
+            </li>
+
+            <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+              <button id="themeToggle" class="btn btn-warning btn-sm" type="button">
+                🌙 Dark Mode
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+   <main class="container py-3"></main>
+
+
+
+
+    <h1 class="text-center section-title mb-5">Tools</h1>
+
+    <div class="row g-4">
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card custom-card h-100">
+          <div class="card-body text-center">
+            <h5 class="card-title">1. Counter</h5>
+            <p id="counterValue" class="counter-number">0</p>
+            <button id="increaseBtn" class="btn btn-success">Increase</button>
+            <button id="decreaseBtn" class="btn btn-danger">Decrease</button>
+            <button id="resetBtn" class="btn btn-secondary">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card custom-card h-100">
+          <div class="card-body">
+            <h5 class="card-title text-center">2. Unit Converter</h5>
+            <input type="text" id="converterInput" class="form-control mb-2" placeholder="Enter a value">
+            <select id="converterType" class="form-select mb-2">
+              <option value="kmToMiles">Kilometers to Miles</option>
+              <option value="cToF">Celsius to Fahrenheit</option>
+              <option value="kgToLbs">Kilograms to Pounds</option>
+            </select>
+            <button id="convertBtn" class="btn btn-primary w-100">Convert</button>
+            <p id="converterResult" class="mt-3 mb-0 fw-bold text-center"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card custom-card h-100">
+          <div class="card-body">
+            <h5 class="card-title text-center">3. Calculator</h5>
+            <input type="text" id="num1" class="form-control mb-2" placeholder="First number">
+            <input type="text" id="num2" class="form-control mb-2" placeholder="Second number">
+            <div class="d-grid gap-2 d-flex justify-content-center">
+              <button class="btn btn-outline-primary calc-btn" data-op="add">+</button>
+              <button class="btn btn-outline-primary calc-btn" data-op="subtract">−</button>
+              <button class="btn btn-outline-primary calc-btn" data-op="multiply">×</button>
+              <button class="btn btn-outline-primary calc-btn" data-op="divide">÷</button>
+            </div>
+            <p id="calcResult" class="mt-3 mb-0 fw-bold text-center"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card custom-card h-100">
+          <div class="card-body">
+            <h5 class="card-title text-center">4. BMI Calculator</h5>
+            <input type="text" id="weightInput" class="form-control mb-2" placeholder="Weight (kg)">
+            <input type="text" id="heightInput" class="form-control mb-2" placeholder="Height (cm)">
+            <button id="bmiBtn" class="btn btn-primary w-100">Calculate BMI</button>
+            <p id="bmiResult" class="mt-3 mb-0 fw-bold text-center"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-8">
+        <div class="card custom-card h-100">
+          <div class="card-body">
+            <h5 class="card-title text-center">5. Registration Form</h5>
+
+            <form id="regForm" novalidate>
+
+              <div class="mb-3">
+                <label for="fullName" class="form-label">Full Name</label>
+                <input type="text" id="fullName" class="form-control">
+                <div class="invalid-feedback" id="fullNameError"></div>
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="text" id="email" class="form-control">
+                <div class="invalid-feedback" id="emailError"></div>
+              </div>
+
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="phone" class="form-label">Phone Number</label>
+                  <input type="text" id="phone" class="form-control">
+                  <div class="invalid-feedback" id="phoneError"></div>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <label for="age" class="form-label">Age</label>
+                  <input type="text" id="age" class="form-control">
+                  <div class="invalid-feedback" id="ageError"></div>
+                </div>
+              </div>
+
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="password" class="form-label">Password</label>
+                  <input type="password" id="password" class="form-control">
+                  <div class="invalid-feedback" id="passwordError"></div>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <label for="confirmPassword" class="form-label">Confirm Password</label>
+                  <input type="password" id="confirmPassword" class="form-control">
+                  <div class="invalid-feedback" id="confirmPasswordError"></div>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label d-block">Gender</label>
+
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="gender" id="genderMale" value="Male">
+                  <label class="form-check-label" for="genderMale">Male</label>
+                </div>
+
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="gender" id="genderFemale" value="Female">
+                  <label class="form-check-label" for="genderFemale">Female</label>
+                </div>
+
+                <div class="text-danger small d-none" id="genderError"></div>
+              </div>
+
+              <div class="mb-3 form-check">
+                <input type="checkbox" id="terms" class="form-check-input">
+                <label for="terms" class="form-check-label">I agree to the terms and conditions</label>
+                <div class="invalid-feedback" id="termsError"></div>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Submit</button>
+              <button type="button" id="formResetBtn" class="btn btn-secondary">Reset</button>
+            </form>
+
+            <div id="formSummary" class="mt-4"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="custom-footer text-center text-white py-3">
+    <p class="mb-0">&copy; 2026 Mujeeb Ur Rehman | Roll No: 2601559</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+  <script src="theme.js"></script>
+
+</body>
+</html>

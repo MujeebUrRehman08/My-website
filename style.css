@@ -1,0 +1,267 @@
+
+:root {
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --accent: #f59e0b;
+  --light-bg: #f8f9ff;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: var(--light-bg);
+  margin: 0;
+}
+
+.custom-navbar {
+  background-color: var(--primary-dark);
+}
+
+.custom-navbar .nav-link {
+  color: white;
+  transition: color 0.3s;
+}
+
+.custom-navbar .nav-link:hover {
+  color: var(--accent);
+}
+
+.banner {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.banner h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.banner p {
+  font-size: 1.15rem;
+  margin-top: 15px;
+}
+
+.banner-btn {
+  transition: all 0.3s ease;
+  padding: 12px 25px;
+}
+
+.banner-btn:hover {
+  transform: translateY(-3px);
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+.section-title {
+  color: var(--primary-dark);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.custom-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.custom-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.custom-card .card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+.custom-table thead {
+  background-color: var(--primary);
+  color: white;
+}
+
+.custom-footer {
+  background-color: var(--primary-dark);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.counter-number {
+  font-size: 4rem;
+  font-weight: bold;
+}
+
+button {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+  .banner {
+    padding: 65px 15px;
+  }
+
+  .banner h1 {
+    font-size: 2rem;
+  }
+
+  .banner p {
+    font-size: 1rem;
+  }
+
+  .counter-number {
+    font-size: 3rem;
+  }
+}
+.banner {
+    background: linear-gradient(135deg, #4f46e5, #3730a3);
+    color: white;
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.banner .container {
+    max-width: 1000px;
+}
+
+.banner h1 {
+    margin-bottom: 25px;
+}
+
+.banner p {
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.banner-btn {
+    transition: all 0.3s ease;
+}
+
+.banner-btn:hover {
+    transform: translateY(-4px);
+    background-color: #f59e0b;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .banner {
+        padding: 55px 15px;
+    }
+
+    .banner h1 {
+        font-size: 2rem;
+    }
+}
+.custom-card .card-img-top {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    background-color: #f8f9ff;
+}
+.custom-card {
+    overflow: hidden;
+}
+
+.custom-card .card-img-top {
+    max-width: 100%;
+}
+
+
+/* Dark Mode */
+
+body.dark-mode {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+body.dark-mode main,
+body.dark-mode main section {
+    background-color: #121212 !important;
+}
+
+body.dark-mode .custom-card {
+    background-color: #242424;
+    color: #f1f1f1;
+    border: 1px solid #444;
+}
+
+body.dark-mode .custom-card .card-title,
+body.dark-mode .custom-card .card-text {
+    color: #f1f1f1;
+}
+
+body.dark-mode .section-title {
+    color: #a5b4fc;
+}
+
+body.dark-mode .custom-table {
+    --bs-table-bg: #242424;
+    --bs-table-color: #f1f1f1;
+    --bs-table-striped-bg: #303030;
+    --bs-table-striped-color: #fff;
+    --bs-table-hover-bg: #383838;
+    --bs-table-hover-color: #fff;
+}
+
+body.dark-mode .custom-table td {
+    color: #f1f1f1;
+}
+
+body.dark-mode .custom-footer {
+    background-color: #080808;
+}
+
+body.dark-mode {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+/* Compact Tools Page Layout */
+
+main.container {
+    padding-top: 25px !important;
+    padding-bottom: 25px !important;
+}
+
+main h1 {
+    margin-bottom: 25px !important;
+    font-size: 30px;
+}
+
+.custom-card .card-body {
+    padding: 15px;
+}
+
+.custom-card .card-title {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.custom-card .form-control,
+.custom-card .form-select {
+    padding: 6px 10px;
+    font-size: 14px;
+}
+
+.custom-card .btn {
+    padding: 5px 12px;
+    font-size: 13px;
+}
+
+.counter-number {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+}
+
+.custom-footer {
+    padding: 10px !important;
+}
